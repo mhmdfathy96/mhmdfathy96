@@ -1,6 +1,6 @@
 # Hi there, I'm Mohamed Fat-hy 👋 ![Visitor Count](https://komarev.com/ghpvc/?username=mhmdfathy96&color=blue)
 
-**Co-Founder @ [Agentech](https://github.com/agentech2026)** — we build AI products and SaaS for businesses.
+**Co-Founder @ [Agentech](https://agentech.tech)** — we build AI products and SaaS for businesses.
 
 **Software Engineer** — Java / Spring Boot & Flutter. 5+ years building scalable backends and mobile apps across e-commerce, SaaS, and telehealth. Now focused on enterprise backend & Generative AI systems. Open to relocation (EU BlueCard eligible).
 
